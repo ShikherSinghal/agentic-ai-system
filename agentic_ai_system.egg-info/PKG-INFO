@@ -1,0 +1,90 @@
+Metadata-Version: 2.4
+Name: agentic_ai_system
+Version: 0.1.0
+Summary: Agentic AI playground with LangChain tools, approval workflow, and safety gating.
+Author-email: Your Name <you@example.com>
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: flask>=3.0.0
+Requires-Dist: langchain>=0.2.10
+Requires-Dist: langchain-openai>=0.1.9
+Requires-Dist: langchain-community>=0.2.9
+Requires-Dist: ddgs>=1.0.4
+Requires-Dist: openai>=1.52.0
+Requires-Dist: tavily-python>=0.3.5
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: pydantic>=2.7.0
+Requires-Dist: requests>=2.32.3
+Requires-Dist: tenacity>=8.3.0
+Requires-Dist: typing-extensions>=4.11.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.23.0; extra == "dev"
+Requires-Dist: pytest-cov>=5.0.0; extra == "dev"
+Requires-Dist: ruff>=0.6.0; extra == "dev"
+Requires-Dist: httpx>=0.27.0; extra == "dev"
+Requires-Dist: mypy>=1.10.0; extra == "dev"
+
+# Agentic AI System
+
+This project demonstrates a safety-conscious agentic AI stack for Windows + WSL:
+
+- **Provisioning scripts** to bootstrap Windows and WSL environments.
+- **LangChain agent** with restricted toolset (safe web search + sandboxed local file reader).
+- **Flask approval console** that requires a human to approve sensitive tool invocations.
+- **Safety checklist and automated test recommendations** (`docs/safety-checklist.md`, `docs/test-plan.md`).
+- **Auto-GPT/BabyAGI style loop** with explicit safety gates (`agent/autoloop.py`).
+
+## Quick Start
+
+1. **Install tooling**
+   ```powershell
+   # Elevated PowerShell on Windows
+   .\scripts\install_windows_wsl.ps1 -Distro "Ubuntu-22.04"
+   ```
+
+   ```bash
+   # Inside WSL
+   ./scripts/install_wsl_requirements.sh
+   ```
+
+2. **Configure secrets**
+   ```bash
+   cp .env.example .env
+   # Choose LLM provider/model, set API keys if needed.
+   ```
+
+3. **Run the agent with approval UI (inside WSL)**
+   ```bash
+   source .venv/bin/activate
+   python scripts/run_agent.py
+   ```
+   Open http://127.0.0.1:5001 to approve or reject tool usage.
+
+4. **Autonomous loop (opt-in)**
+   ```bash
+   python scripts/run_autoloop.py "Research the latest LangChain safety practices"
+   ```
+   Each run requests explicit approval before proceeding and at configurable intervals.
+
+## Project Layout
+
+- `agent/` – Core agent runtime, tools, configuration, and safety loop.
+- `app/` – Flask approval UI.
+- `scripts/` – Installation helper scripts and launchers.
+- `docs/` – Installation + safety documentation.
+- `tests/` – Placeholder for automated tests.
+
+For deeper configuration and safety notes, visit `docs/`.
+
+## Model & Search Providers
+
+- **Free option (local):** Install [Ollama](https://ollama.com/download) on Windows, run `ollama pull llama3.1`, then set in `.env`:
+  ```
+  LLM_PROVIDER=ollama
+  LLM_MODEL=llama3.1
+  # If Ollama runs on Windows while the agent runs in WSL:
+  # OLLAMA_BASE_URL=http://127.0.0.1:11434
+  ```
+- **OpenAI (paid):** Keep `LLM_PROVIDER=openai` and provide `OPENAI_API_KEY`.
+- **Search:** The default Tavily tool needs `TAVILY_API_KEY`. To swap in a free search provider (e.g., DuckDuckGo), update `agent/tools.py` and reflect the change in `docs/safety-checklist.md`.

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Agent Approval Console</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Agent Approval Console</h1>
+      <p>Review and approve or reject sensitive tool invocations.</p>
+    </header>
+
+    <main>
+      <section id="pending-approvals">
+        <h2>Pending Requests</h2>
+        <div id="approvals-container" class="card-list"></div>
+      </section>
+    </main>
+
+    <template id="approval-card-template">
+      <article class="card">
+        <h3 class="card-title"></h3>
+        <p class="card-meta"></p>
+        <pre class="card-payload"></pre>
+        <div class="card-actions">
+          <button class="approve">Approve</button>
+          <button class="reject">Reject</button>
+        </div>
+      </article>
+    </template>
+
+    <script type="module">
+      const container = document.getElementById("approvals-container");
+      const template = document.getElementById("approval-card-template");
+
+      async function fetchApprovals() {
+        const response = await fetch("/api/approvals?status=pending");
+        const payload = await response.json();
+        renderApprovals(payload.approvals || []);
+      }
+
+      function renderApprovals(items) {
+        container.innerHTML = "";
+        if (!items.length) {
+          container.innerHTML = "<p>No pending approvals 🎉</p>";
+          return;
+        }
+        items.forEach((item) => {
+          const node = template.content.cloneNode(true);
+          node.querySelector(".card-title").textContent = item.title;
+          node.querySelector(
+            ".card-meta"
+          ).textContent = `${item.risk_level.toUpperCase()} • ${new Date(
+            item.created_at
+          ).toLocaleString()}`;
+          node.querySelector(".card-payload").textContent = JSON.stringify(
+            item.payload,
+            null,
+            2
+          );
+          node.querySelector(".approve").addEventListener("click", () =>
+            submitDecision(item.id, "approved")
+          );
+          node.querySelector(".reject").addEventListener("click", () =>
+            submitDecision(item.id, "rejected")
+          );
+          container.appendChild(node);
+        });
+      }
+
+      async function submitDecision(requestId, decision) {
+        const reason =
+          decision === "rejected"
+            ? prompt("Optional: provide a reason for rejection", "")
+            : "";
+        await fetch(`/api/approvals/${requestId}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ decision, reason }),
+        });
+        fetchApprovals();
+      }
+
+      setInterval(fetchApprovals, 2500);
+      fetchApprovals();
+    </script>
+  </body>
+</html>

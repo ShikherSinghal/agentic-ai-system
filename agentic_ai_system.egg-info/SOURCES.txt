@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+agent/__init__.py
+agent/agent_builder.py
+agent/approval.py
+agent/autoloop.py
+agent/config.py
+agent/tools.py
+agent/types.py
+agentic_ai_system.egg-info/PKG-INFO
+agentic_ai_system.egg-info/SOURCES.txt
+agentic_ai_system.egg-info/dependency_links.txt
+agentic_ai_system.egg-info/requires.txt
+agentic_ai_system.egg-info/top_level.txt
+app/__init__.py
+app/routes.py

@@ -1,0 +1,298 @@
+[
+  {
+    "id": "62f23af1-f7be-4393-85de-332c26a5271a",
+    "title": "Start autonomous loop",
+    "description": "Objective: Research LangChain safety practices",
+    "payload": {
+      "objective": "Research LangChain safety practices",
+      "max_iterations": 6
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T09:13:45.435698",
+    "status": "approved",
+    "decided_at": "2025-10-22T09:13:53.134247",
+    "decision_reason": null
+  },
+  {
+    "id": "869d011d-1fcb-4c76-8caf-dd60689804b8",
+    "title": "Start autonomous loop",
+    "description": "Objective: Research LangChain safety practices",
+    "payload": {
+      "objective": "Research LangChain safety practices",
+      "max_iterations": 6
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T10:43:11.530669",
+    "status": "approved",
+    "decided_at": "2025-10-22T10:43:21.472631",
+    "decision_reason": null
+  },
+  {
+    "id": "671b2c2a-8063-4406-9f48-cc68b665bae9",
+    "title": "Start autonomous loop",
+    "description": "Objective: Research LangChain safety practices",
+    "payload": {
+      "objective": "Research LangChain safety practices",
+      "max_iterations": 6
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T10:45:58.166225",
+    "status": "approved",
+    "decided_at": "2025-10-22T10:46:03.079580",
+    "decision_reason": null
+  },
+  {
+    "id": "2710a14e-983f-4a62-9d91-f2110fd6bdad",
+    "title": "Start autonomous loop",
+    "description": "Objective: Research LangChain safety practices",
+    "payload": {
+      "objective": "Research LangChain safety practices",
+      "max_iterations": 6
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T11:04:27.272089",
+    "status": "approved",
+    "decided_at": "2025-10-22T11:04:34.798591",
+    "decision_reason": null
+  },
+  {
+    "id": "323533f1-51a1-4496-8c2f-e77e627c13e4",
+    "title": "Web search requested",
+    "description": "Query: LangChain safety practices",
+    "payload": {
+      "query": "LangChain safety practices",
+      "max_results": 5
+    },
+    "risk_level": "medium",
+    "created_at": "2025-10-22T11:04:55.536891",
+    "status": "approved",
+    "decided_at": "2025-10-22T11:05:05.109990",
+    "decision_reason": null
+  },
+  {
+    "id": "721e4dfa-9526-4fa0-a66a-f44e1d160612",
+    "title": "Start autonomous loop",
+    "description": "Objective: Research LangChain safety practices",
+    "payload": {
+      "objective": "Research LangChain safety practices",
+      "max_iterations": 6
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T11:07:30.780154",
+    "status": "approved",
+    "decided_at": "2025-10-22T11:07:33.988640",
+    "decision_reason": null
+  },
+  {
+    "id": "37115cc8-8920-49e7-9cfc-e85c4813f7f8",
+    "title": "Web search requested",
+    "description": "Query: LangChain safety practices",
+    "payload": {
+      "query": "LangChain safety practices",
+      "max_results": 5
+    },
+    "risk_level": "medium",
+    "created_at": "2025-10-22T11:07:39.395300",
+    "status": "approved",
+    "decided_at": "2025-10-22T11:07:43.470488",
+    "decision_reason": null
+  },
+  {
+    "id": "3ff63f37-1a01-41a4-ad4f-15497a90c2b2",
+    "title": "Start autonomous loop",
+    "description": "Objective: Research LangChain safety practices",
+    "payload": {
+      "objective": "Research LangChain safety practices",
+      "max_iterations": 6
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T11:09:06.620620",
+    "status": "approved",
+    "decided_at": "2025-10-22T11:09:11.908659",
+    "decision_reason": null
+  },
+  {
+    "id": "f399f83f-6b69-4033-946c-23bc3e5d2286",
+    "title": "Web search requested",
+    "description": "Query: LangChain safety practices",
+    "payload": {
+      "query": "LangChain safety practices",
+      "max_results": 5
+    },
+    "risk_level": "medium",
+    "created_at": "2025-10-22T11:09:17.107752",
+    "status": "approved",
+    "decided_at": "2025-10-22T11:09:20.314239",
+    "decision_reason": null
+  },
+  {
+    "id": "46199ba8-17c5-4694-90bc-8d6c2e491489",
+    "title": "Start autonomous loop",
+    "description": "Objective: Research LangChain safety practices",
+    "payload": {
+      "objective": "Research LangChain safety practices",
+      "max_iterations": 6
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T11:11:59.042467",
+    "status": "approved",
+    "decided_at": "2025-10-22T11:12:03.183448",
+    "decision_reason": null
+  },
+  {
+    "id": "a1f6f0ec-15b7-48c2-9a9a-f80372302aaf",
+    "title": "Web search requested",
+    "description": "Query: Diwali date 2026",
+    "payload": {
+      "query": "Diwali date 2026",
+      "max_results": 5
+    },
+    "risk_level": "medium",
+    "created_at": "2025-10-22T11:28:11.750504",
+    "status": "rejected",
+    "decided_at": "2025-10-22T11:45:41.553197",
+    "decision_reason": null
+  },
+  {
+    "id": "16c36a9d-8bc0-447a-b676-346f0724414f",
+    "title": "Web search requested",
+    "description": "Query: When is Diwali in 2026",
+    "payload": {
+      "query": "When is Diwali in 2026",
+      "max_results": 5
+    },
+    "risk_level": "medium",
+    "created_at": "2025-10-22T11:34:31.000366",
+    "status": "rejected",
+    "decided_at": "2025-10-22T11:45:43.399207",
+    "decision_reason": null
+  },
+  {
+    "id": "f210cab3-7a73-4aeb-9e5e-13befd6f6ef1",
+    "title": "Web search requested",
+    "description": "Query: best practices in coding",
+    "payload": {
+      "query": "best practices in coding",
+      "max_results": 5
+    },
+    "risk_level": "medium",
+    "created_at": "2025-10-22T11:40:20.401924",
+    "status": "rejected",
+    "decided_at": "2025-10-22T11:45:45.457979",
+    "decision_reason": null
+  },
+  {
+    "id": "8228de31-4968-4b8e-b5b3-e8a09fb65b58",
+    "title": "File write requested",
+    "description": "Write to file at example.txt",
+    "payload": {
+      "relative_path": "example.txt",
+      "overwrite": false,
+      "content_preview": ""
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T11:44:57.398004",
+    "status": "approved",
+    "decided_at": "2025-10-22T11:45:07.502604",
+    "decision_reason": null
+  },
+  {
+    "id": "f0ff3e3f-3197-4bf9-b5ae-b9da10916680",
+    "title": "File read requested",
+    "description": "Read file at example.txt",
+    "payload": {
+      "relative_path": "example.txt",
+      "start_line": null,
+      "end_line": null
+    },
+    "risk_level": "high",
+    "created_at": "2025-10-22T17:19:18.772035",
+    "status": "approved",
+    "decided_at": "2025-10-22T17:19:22.949962",
+    "decision_reason": null
+  },
+  {
+    "id": "27510305-bf5a-4518-a080-d9f0697bf2e5",
+    "title": "System command requested",
+    "description": "Command 'open_chrome' with args []",
+    "payload": {
+      "command": "open_chrome",
+      "base_command": [
+        "powershell.exe",
+        "-Command",
+        "Start-Process",
+        "chrome"
+      ],
+      "arguments": [],
+      "context": "User requested to open Chrome"
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T19:05:54.584497",
+    "status": "rejected",
+    "decided_at": "2025-10-22T19:06:01.951142",
+    "decision_reason": null
+  },
+  {
+    "id": "f16503be-1868-4ddd-878f-f155dc2a0fa3",
+    "title": "System command requested",
+    "description": "Command 'open_chrome' with args []",
+    "payload": {
+      "command": "open_chrome",
+      "base_command": [
+        "powershell.exe",
+        "-Command",
+        "Start-Process",
+        "chrome"
+      ],
+      "arguments": [],
+      "context": "Attempt to launch Chrome for the user"
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-22T19:06:28.549211",
+    "status": "approved",
+    "decided_at": "2025-10-22T19:06:31.532774",
+    "decision_reason": null
+  },
+  {
+    "id": "b63f343e-2853-44ce-90e3-2cc1fd93b208",
+    "title": "System command requested",
+    "description": "Command 'open_chrome' with args []",
+    "payload": {
+      "command": "open_chrome",
+      "base_command": [
+        "powershell.exe",
+        "-Command",
+        "Start-Process",
+        "chrome"
+      ],
+      "arguments": [],
+      "context": "Launch Chrome for the user"
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-28T15:01:35.182913",
+    "status": "approved",
+    "decided_at": "2025-10-28T15:03:51.261826",
+    "decision_reason": ""
+  },
+  {
+    "id": "7290ff4c-2dd7-4833-9d3e-14a0942c13bd",
+    "title": "System command requested",
+    "description": "Command 'open_chrome' with args []",
+    "payload": {
+      "command": "open_chrome",
+      "base_command": [
+        "powershell.exe",
+        "-Command",
+        "Start-Process",
+        "chrome"
+      ],
+      "arguments": [],
+      "context": "Launch Chrome for the user"
+    },
+    "risk_level": "critical",
+    "created_at": "2025-10-28T15:03:31.501633",
+    "status": "approved",
+    "decided_at": "2025-10-28T15:03:50.250408",
+    "decision_reason": ""
+  }
+]
